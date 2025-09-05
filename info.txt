@@ -1,0 +1,12 @@
+to run frontend
+
+cd frontend
+run in terminal - npm run dev
+
+
+to run backend
+
+cd backend
+run in terminal -   source env/Scripts/activate
+                    cd backend
+                    python manage.py runserver

@@ -1,0 +1,15 @@
+asgiref
+Django
+django-cors-headers
+djangorestframework
+djangorestframework-simplejwt
+PyJWT
+pytz
+sqlparse
+psycopg2-binary
+python-dotenv
+
+# {
+#     "refresh": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoicmVmcmVzaCIsImV4cCI6MTc1NjM3MzYwOSwiaWF0IjoxNzU2Mjg3MjA5LCJqdGkiOiIyYjZhZDk2MDBhMDI0YzZiOWQzNTcyODdkYTJiMDRmZiIsInVzZXJfaWQiOiIxIn0.nORK_1cjhuxicOR3nKqXsOCVtWOzmJ_R0S0Trl353_U",
+#     "access": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0b2tlbl90eXBlIjoiYWNjZXNzIiwiZXhwIjoxNzU2Mjg5MDA5LCJpYXQiOjE3NTYyODcyMDksImp0aSI6IjY3OWRlYzJkZGUwZDRlOGNiMGYyOTUxMzNjMDI2MDY1IiwidXNlcl9pZCI6IjEifQ.A8DdcqNHy4_mM3UL88sghg9GL8aOhpO9BU3N8c0hHGw"
+# }
